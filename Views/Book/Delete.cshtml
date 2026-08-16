@@ -1,0 +1,18 @@
+@model LibraryManagementSystem.Models.Book
+@{ ViewData["Title"] = "Delete Book"; }
+<div class="row justify-content-center">
+    <div class="col-md-5">
+        <div class="card border-danger">
+            <div class="card-header fw-semibold text-danger"><i class="bi bi-trash me-2"></i>Delete Book</div>
+            <div class="card-body">
+                <p>Are you sure you want to delete <strong>@Model.Title</strong>?</p>
+                <p class="text-muted small">This will fail if the book has loan or reservation history.</p>
+                <form asp-action="Delete" asp-route-id="@Model.BookId" method="post" class="d-flex gap-2">
+                    @Html.AntiForgeryToken()
+                    <button type="submit" class="btn btn-danger">Yes, Delete</button>
+                    <a asp-action="Index" class="btn btn-outline-secondary">Cancel</a>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,7 @@
+@model IEnumerable<LibraryManagementSystem.Data.Repositories.MemberSummaryViewDto>
+@{ ViewData["Title"] = "Department Statistics"; var groups = Model.GroupBy(m => string.IsNullOrWhiteSpace(m.Department) ? "Unassigned" : m.Department).OrderBy(g => g.Key); }
+<div class="d-flex justify-content-between align-items-end mb-4"><div><h5 class="fw-bold mb-1">Department performance</h5><p class="text-muted small mb-0">A department-level view of reader membership, circulation, and fines.</p></div><a asp-action="Index" class="btn btn-outline-secondary btn-sm">Back to reports</a></div>
+<div class="card"><div class="card-body p-0 table-responsive"><table class="table table-hover mb-0"><thead><tr><th>Department</th><th>Members</th><th>Total loans</th><th>Active loans</th><th>Overdue members</th><th>Unpaid fines</th></tr></thead><tbody>
+@foreach (var department in groups) { <tr><td class="fw-semibold">@department.Key</td><td>@department.Count()</td><td>@department.Sum(m => m.TotalLoans)</td><td>@department.Sum(m => m.ActiveLoans)</td><td>@department.Count(m => m.OverdueStatus == "Has Overdue")</td><td>@department.Sum(m => m.UnpaidFines).ToString("F2") BDT</td></tr> }
+@if (!groups.Any()) { <tr><td colspan="6"><div class="empty-state"><div class="empty-icon"><i class="bi bi-buildings"></i></div>No department records found.</div></td></tr> }
+</tbody></table></div></div>

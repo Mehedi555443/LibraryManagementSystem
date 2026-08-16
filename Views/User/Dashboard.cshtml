@@ -1,0 +1,100 @@
+@model UserDashboardViewModel
+@{ ViewData["Title"] = "My Dashboard"; }
+<h4 class="fw-bold mb-4"><i class="bi bi-grid me-2"></i>My Dashboard</h4>
+
+@* Stats *@
+<div class="row g-3 mb-4">
+    <div class="col-md-3">
+        <div class="card text-white bg-primary text-center p-3">
+            <div class="fs-2 fw-bold">@Model.Loans.Count</div>
+            <div class="small">Total Loans</div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-white bg-warning text-center p-3">
+            <div class="fs-2 fw-bold">@Model.Loans.Count(l => l.Status == "Borrowed")</div>
+            <div class="small">Currently Borrowed</div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-white bg-info text-center p-3">
+            <div class="fs-2 fw-bold">@Model.Reservations.Count(r => r.Status == "Pending" || r.Status == "Ready")</div>
+            <div class="small">Active Reservations</div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-white bg-danger text-center p-3">
+            <div class="fs-2 fw-bold">@Model.Fines.Count(f => !f.IsPaid)</div>
+            <div class="small">Unpaid Fines</div>
+        </div>
+    </div>
+</div>
+
+@* Current Loans *@
+@if (Model.Loans.Any(l => l.Status == "Borrowed"))
+{
+    <h5 class="fw-semibold mb-2">Currently Borrowed</h5>
+    <div class="card mb-4">
+        <div class="card-body p-0">
+            <table class="table table-sm mb-0">
+                <thead class="table-light"><tr><th>Book</th><th>Due Date</th><th>Status</th></tr></thead>
+                <tbody>
+                @foreach (var l in Model.Loans.Where(l => l.Status == "Borrowed"))
+                {
+                    var overdue = l.DueDate.Date < DateTime.Today;
+                    <tr class="@(overdue ? "table-danger" : "")">
+                        <td>@l.Book?.Title</td>
+                        <td>@l.DueDate.ToString("dd/MM/yyyy")</td>
+                        <td><span class="badge @(overdue ? "bg-danger" : "bg-success")">@(overdue ? "Overdue" : "On Time")</span></td>
+                    </tr>
+                }
+                </tbody>
+            </table>
+        </div>
+    </div>
+}
+
+@* Unpaid Fines *@
+@if (Model.Fines.Any(f => !f.IsPaid))
+{
+    <h5 class="fw-semibold mb-2 text-danger">Unpaid Fines</h5>
+    <div class="card mb-4">
+        <div class="card-body p-0">
+            <table class="table table-sm mb-0">
+                <thead class="table-light"><tr><th>Book</th><th>Fine Date</th><th>Amount</th></tr></thead>
+                <tbody>
+                @foreach (var f in Model.Fines.Where(f => !f.IsPaid))
+                {
+                    <tr>
+                        <td>@f.Loan?.Book?.Title</td>
+                        <td>@f.FineDate.ToString("dd/MM/yyyy")</td>
+                        <td class="fw-semibold text-danger">@f.Amount.ToString("F2") BDT</td>
+                    </tr>
+                }
+                </tbody>
+            </table>
+        </div>
+    </div>
+}
+
+@* Recommendations *@
+@if (Model.RecommendedBooks.Any())
+{
+    <h5 class="fw-semibold mb-2">Recommended For You</h5>
+    <div class="row g-3">
+    @foreach (var b in Model.RecommendedBooks.Take(4))
+    {
+        <div class="col-md-3">
+            <div class="card h-100">
+                <div class="card-body p-3">
+                    <h6 class="fw-semibold mb-1">@b.Title</h6>
+                    <p class="text-muted small mb-0">@b.Author?.AuthorName</p>
+                </div>
+                <div class="card-footer bg-transparent border-0 pt-0 pb-2 px-3">
+                    <a asp-controller="Book" asp-action="Details" asp-route-id="@b.BookId" class="btn btn-outline-primary btn-sm w-100">View</a>
+                </div>
+            </div>
+        </div>
+    }
+    </div>
+}

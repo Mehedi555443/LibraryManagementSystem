@@ -1,0 +1,692 @@
+D:\Project Work\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.csproj.AssemblyReference.cache
+D:\Project Work\LibraryManagementSystem\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Project Work\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project Work\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.AssemblyInfoInputs.cache
+D:\Project Work\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.AssemblyInfo.cs
+D:\Project Work\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.csproj.CoreCompileInputs.cache
+D:\Project Work\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.MvcApplicationPartsAssemblyInfo.cache
+D:\Project Work\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.RazorAssemblyInfo.cache
+D:\Project Work\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.RazorAssemblyInfo.cs
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\appsettings.Development.json
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\appsettings.json
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\LibraryManagementSystem.staticwebassets.endpoints.json
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\LibraryManagementSystem.exe
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\LibraryManagementSystem.deps.json
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\LibraryManagementSystem.runtimeconfig.json
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\LibraryManagementSystem.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\LibraryManagementSystem.pdb
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\Humanizer.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\MailKit.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\MimeKit.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\Oracle.EntityFrameworkCore.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\Oracle.ManagedDataAccess.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\System.CodeDom.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\System.Diagnostics.PerformanceCounter.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\System.DirectoryServices.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\System.DirectoryServices.Protocols.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.DirectoryServices.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\runtimes\linux\lib\net6.0\System.DirectoryServices.Protocols.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\runtimes\osx\lib\net6.0\System.DirectoryServices.Protocols.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.DirectoryServices.Protocols.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Project Work\LibraryManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Project Work\LibraryManagementSystem\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Project Work\LibraryManagementSystem\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Project Work\LibraryManagementSystem\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Project Work\LibraryManagementSystem\obj\Debug\net8.0\scopedcss\bundle\LibraryManagementSystem.styles.css
+D:\Project Work\LibraryManagementSystem\obj\Debug\net8.0\staticwebassets.build.json
+D:\Project Work\LibraryManagementSystem\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Project Work\LibraryManagementSystem\obj\Debug\net8.0\staticwebassets.development.json
+D:\Project Work\LibraryManagementSystem\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Project Work\LibraryManagementSystem\obj\Debug\net8.0\swae.build.ex.cache
+D:\Project Work\LibraryManagementSystem\obj\Debug\net8.0\LibraryM.4D120AE7.Up2Date
+D:\Project Work\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.dll
+D:\Project Work\LibraryManagementSystem\obj\Debug\net8.0\refint\LibraryManagementSystem.dll
+D:\Project Work\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.pdb
+D:\Project Work\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.genruntimeconfig.cache
+D:\Project Work\LibraryManagementSystem\obj\Debug\net8.0\ref\LibraryManagementSystem.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\appsettings.Development.json
+D:\LibraryManagementSystem\bin\Debug\net8.0\appsettings.json
+D:\LibraryManagementSystem\bin\Debug\net8.0\LibraryManagementSystem.staticwebassets.endpoints.json
+D:\LibraryManagementSystem\bin\Debug\net8.0\LibraryManagementSystem.exe
+D:\LibraryManagementSystem\bin\Debug\net8.0\LibraryManagementSystem.deps.json
+D:\LibraryManagementSystem\bin\Debug\net8.0\LibraryManagementSystem.runtimeconfig.json
+D:\LibraryManagementSystem\bin\Debug\net8.0\LibraryManagementSystem.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\LibraryManagementSystem.pdb
+D:\LibraryManagementSystem\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\Humanizer.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\MailKit.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\MimeKit.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\Oracle.EntityFrameworkCore.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\Oracle.ManagedDataAccess.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\System.CodeDom.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\System.Diagnostics.PerformanceCounter.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\System.DirectoryServices.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\System.DirectoryServices.Protocols.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.DirectoryServices.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\runtimes\linux\lib\net6.0\System.DirectoryServices.Protocols.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\runtimes\osx\lib\net6.0\System.DirectoryServices.Protocols.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.DirectoryServices.Protocols.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\LibraryManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.csproj.AssemblyReference.cache
+D:\LibraryManagementSystem\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.AssemblyInfoInputs.cache
+D:\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.AssemblyInfo.cs
+D:\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.csproj.CoreCompileInputs.cache
+D:\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.MvcApplicationPartsAssemblyInfo.cache
+D:\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.RazorAssemblyInfo.cache
+D:\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.RazorAssemblyInfo.cs
+D:\LibraryManagementSystem\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\LibraryManagementSystem\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\LibraryManagementSystem\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\LibraryManagementSystem\obj\Debug\net8.0\scopedcss\bundle\LibraryManagementSystem.styles.css
+D:\LibraryManagementSystem\obj\Debug\net8.0\staticwebassets.build.json
+D:\LibraryManagementSystem\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\LibraryManagementSystem\obj\Debug\net8.0\staticwebassets.development.json
+D:\LibraryManagementSystem\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\LibraryManagementSystem\obj\Debug\net8.0\swae.build.ex.cache
+D:\LibraryManagementSystem\obj\Debug\net8.0\LibraryM.4D120AE7.Up2Date
+D:\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.dll
+D:\LibraryManagementSystem\obj\Debug\net8.0\refint\LibraryManagementSystem.dll
+D:\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.pdb
+D:\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.genruntimeconfig.cache
+D:\LibraryManagementSystem\obj\Debug\net8.0\ref\LibraryManagementSystem.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\net8.0\refint\LibraryManagementSystem.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.pdb
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.csproj.AssemblyReference.cache
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\net8.0\rpswa.dswa.cache.json
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.AssemblyInfoInputs.cache
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.AssemblyInfo.cs
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.csproj.CoreCompileInputs.cache
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.MvcApplicationPartsAssemblyInfo.cache
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.RazorAssemblyInfo.cache
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.RazorAssemblyInfo.cs
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\appsettings.Development.json
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\appsettings.json
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\LibraryManagementSystem.staticwebassets.endpoints.json
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\LibraryManagementSystem.exe
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\LibraryManagementSystem.deps.json
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\LibraryManagementSystem.runtimeconfig.json
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\LibraryManagementSystem.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\LibraryManagementSystem.pdb
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\Humanizer.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\MailKit.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\MimeKit.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\Mono.TextTemplating.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\Oracle.EntityFrameworkCore.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\Oracle.ManagedDataAccess.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\System.CodeDom.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\System.Composition.Convention.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\System.Composition.Hosting.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\System.Composition.Runtime.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\System.Composition.TypedParts.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\System.Diagnostics.PerformanceCounter.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\System.DirectoryServices.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\System.DirectoryServices.Protocols.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\System.Drawing.Common.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\System.Security.Permissions.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\System.Windows.Extensions.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.DirectoryServices.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\runtimes\linux\lib\net6.0\System.DirectoryServices.Protocols.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\runtimes\osx\lib\net6.0\System.DirectoryServices.Protocols.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.DirectoryServices.Protocols.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\net8.0\rjimswa.dswa.cache.json
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\net8.0\scopedcss\bundle\LibraryManagementSystem.styles.css
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\net8.0\staticwebassets.build.json
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\net8.0\staticwebassets.build.json.cache
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\net8.0\staticwebassets.development.json
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\net8.0\swae.build.ex.cache
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\net8.0\LibraryM.4D120AE7.Up2Date
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.genruntimeconfig.cache
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\net8.0\ref\LibraryManagementSystem.dll
+E:\Code\VS\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\LibraryManagementSystem1-main\obj\Debug\net8.0\LibraryManagementSystem.dll
+E:\LibraryManagementSystem1-main\obj\Debug\net8.0\refint\LibraryManagementSystem.dll
+E:\LibraryManagementSystem1-main\obj\Debug\net8.0\LibraryManagementSystem.pdb
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\appsettings.Development.json
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\appsettings.json
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\LibraryManagementSystem.staticwebassets.endpoints.json
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\LibraryManagementSystem.exe
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\LibraryManagementSystem.deps.json
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\LibraryManagementSystem.runtimeconfig.json
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\LibraryManagementSystem.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\LibraryManagementSystem.pdb
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\Humanizer.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\MailKit.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\MimeKit.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\Mono.TextTemplating.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\Oracle.EntityFrameworkCore.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\Oracle.ManagedDataAccess.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\System.CodeDom.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\System.Composition.Convention.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\System.Composition.Hosting.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\System.Composition.Runtime.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\System.Composition.TypedParts.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\System.Diagnostics.PerformanceCounter.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\System.DirectoryServices.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\System.DirectoryServices.Protocols.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\System.Drawing.Common.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\System.Security.Permissions.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\System.Windows.Extensions.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.DirectoryServices.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\runtimes\linux\lib\net6.0\System.DirectoryServices.Protocols.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\runtimes\osx\lib\net6.0\System.DirectoryServices.Protocols.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.DirectoryServices.Protocols.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+E:\LibraryManagementSystem1-main\obj\Debug\net8.0\LibraryManagementSystem.csproj.AssemblyReference.cache
+E:\LibraryManagementSystem1-main\obj\Debug\net8.0\rpswa.dswa.cache.json
+E:\LibraryManagementSystem1-main\obj\Debug\net8.0\LibraryManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+E:\LibraryManagementSystem1-main\obj\Debug\net8.0\LibraryManagementSystem.AssemblyInfoInputs.cache
+E:\LibraryManagementSystem1-main\obj\Debug\net8.0\LibraryManagementSystem.AssemblyInfo.cs
+E:\LibraryManagementSystem1-main\obj\Debug\net8.0\LibraryManagementSystem.csproj.CoreCompileInputs.cache
+E:\LibraryManagementSystem1-main\obj\Debug\net8.0\LibraryManagementSystem.MvcApplicationPartsAssemblyInfo.cache
+E:\LibraryManagementSystem1-main\obj\Debug\net8.0\LibraryManagementSystem.RazorAssemblyInfo.cache
+E:\LibraryManagementSystem1-main\obj\Debug\net8.0\LibraryManagementSystem.RazorAssemblyInfo.cs
+E:\LibraryManagementSystem1-main\obj\Debug\net8.0\rjimswa.dswa.cache.json
+E:\LibraryManagementSystem1-main\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+E:\LibraryManagementSystem1-main\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+E:\LibraryManagementSystem1-main\obj\Debug\net8.0\scopedcss\bundle\LibraryManagementSystem.styles.css
+E:\LibraryManagementSystem1-main\obj\Debug\net8.0\staticwebassets.build.json
+E:\LibraryManagementSystem1-main\obj\Debug\net8.0\staticwebassets.build.json.cache
+E:\LibraryManagementSystem1-main\obj\Debug\net8.0\staticwebassets.development.json
+E:\LibraryManagementSystem1-main\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\LibraryManagementSystem1-main\obj\Debug\net8.0\swae.build.ex.cache
+E:\LibraryManagementSystem1-main\obj\Debug\net8.0\LibraryM.4D120AE7.Up2Date
+E:\LibraryManagementSystem1-main\obj\Debug\net8.0\LibraryManagementSystem.genruntimeconfig.cache
+E:\LibraryManagementSystem1-main\obj\Debug\net8.0\ref\LibraryManagementSystem.dll
+E:\LibraryManagementSystem1-main\bin\Debug\net8.0\LibraryManagementSystem.staticwebassets.runtime.json
+D:\New folder\OneDrive\Documents\ChatGPT\Smart Library with Reservation System\build-validation\appsettings.Development.json
+D:\New folder\OneDrive\Documents\ChatGPT\Smart Library with Reservation System\build-validation\appsettings.json
+D:\New folder\OneDrive\Documents\ChatGPT\Smart Library with Reservation System\build-validation\LibraryManagementSystem.staticwebassets.runtime.json
+D:\New folder\OneDrive\Documents\ChatGPT\Smart Library with Reservation System\build-validation\LibraryManagementSystem.staticwebassets.endpoints.json
+D:\New folder\OneDrive\Documents\ChatGPT\Smart Library with Reservation System\build-validation\LibraryManagementSystem.exe
+D:\New folder\OneDrive\Documents\ChatGPT\Smart Library with Reservation System\build-validation\LibraryManagementSystem.deps.json
+D:\New folder\OneDrive\Documents\ChatGPT\Smart Library with Reservation System\build-validation\LibraryManagementSystem.runtimeconfig.json
+D:\New folder\OneDrive\Documents\ChatGPT\Smart Library with Reservation System\build-validation\LibraryManagementSystem.dll
+D:\New folder\OneDrive\Documents\ChatGPT\Smart Library with Reservation System\build-validation\LibraryManagementSystem.pdb
+C:\Users\Fuyad\AppData\Local\Temp\LibraryManagementSystem-build-verify\appsettings.Development.json
+C:\Users\Fuyad\AppData\Local\Temp\LibraryManagementSystem-build-verify\appsettings.json
+C:\Users\Fuyad\AppData\Local\Temp\LibraryManagementSystem-build-verify\LibraryManagementSystem.staticwebassets.runtime.json
+C:\Users\Fuyad\AppData\Local\Temp\LibraryManagementSystem-build-verify\LibraryManagementSystem.staticwebassets.endpoints.json
+C:\Users\Fuyad\AppData\Local\Temp\LibraryManagementSystem-build-verify\LibraryManagementSystem.exe
+C:\Users\Fuyad\AppData\Local\Temp\LibraryManagementSystem-build-verify\LibraryManagementSystem.deps.json
+C:\Users\Fuyad\AppData\Local\Temp\LibraryManagementSystem-build-verify\LibraryManagementSystem.runtimeconfig.json
+C:\Users\Fuyad\AppData\Local\Temp\LibraryManagementSystem-build-verify\LibraryManagementSystem.dll
+C:\Users\Fuyad\AppData\Local\Temp\LibraryManagementSystem-build-verify\LibraryManagementSystem.pdb
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\appsettings.json
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\LibraryManagementSystem.staticwebassets.runtime.json
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\LibraryManagementSystem.staticwebassets.endpoints.json
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\LibraryManagementSystem.exe
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\LibraryManagementSystem.deps.json
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\LibraryManagementSystem.runtimeconfig.json
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\LibraryManagementSystem.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\LibraryManagementSystem.pdb
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\Humanizer.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\MailKit.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\MimeKit.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\Oracle.EntityFrameworkCore.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\Oracle.ManagedDataAccess.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\System.DirectoryServices.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.DirectoryServices.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\runtimes\linux\lib\net6.0\System.DirectoryServices.Protocols.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\runtimes\osx\lib\net6.0\System.DirectoryServices.Protocols.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.DirectoryServices.Protocols.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\obj\Debug\net8.0\LibraryManagementSystem.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\obj\Debug\net8.0\LibraryManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\obj\Debug\net8.0\LibraryManagementSystem.AssemblyInfoInputs.cache
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\obj\Debug\net8.0\LibraryManagementSystem.AssemblyInfo.cs
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\obj\Debug\net8.0\LibraryManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\obj\Debug\net8.0\LibraryManagementSystem.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\obj\Debug\net8.0\LibraryManagementSystem.RazorAssemblyInfo.cache
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\obj\Debug\net8.0\LibraryManagementSystem.RazorAssemblyInfo.cs
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\obj\Debug\net8.0\scopedcss\bundle\LibraryManagementSystem.styles.css
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\obj\Debug\net8.0\swae.build.ex.cache
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\obj\Debug\net8.0\LibraryM.4D120AE7.Up2Date
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\obj\Debug\net8.0\LibraryManagementSystem.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\obj\Debug\net8.0\refint\LibraryManagementSystem.dll
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\obj\Debug\net8.0\LibraryManagementSystem.pdb
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\obj\Debug\net8.0\LibraryManagementSystem.genruntimeconfig.cache
+C:\Users\Admin\Downloads\LibraryManagementSystem1-main (5)\LibraryManagementSystem1-main\obj\Debug\net8.0\ref\LibraryManagementSystem.dll

@@ -1,0 +1,37 @@
+@model IEnumerable<LibraryManagementSystem.Models.Loan>
+@{ ViewData["Title"] = "My Loans"; }
+<h4 class="fw-bold mb-3"><i class="bi bi-arrow-left-right me-2"></i>My Loans</h4>
+@if (!Model.Any())
+{
+    <div class="text-center text-muted py-5">
+        <i class="bi bi-journal-x" style="font-size:3rem;"></i>
+        <p class="mt-2">You have no loans yet.</p>
+        <a asp-controller="Book" asp-action="Browse" class="btn btn-primary btn-sm">Browse Books</a>
+    </div>
+}
+else
+{
+    <div class="card">
+        <div class="card-body p-0">
+            <table class="table table-hover mb-0">
+                <thead class="table-light">
+                    <tr><th>Book</th><th>Issue Date</th><th>Due Date</th><th>Return Date</th><th>Status</th><th>Fine</th></tr>
+                </thead>
+                <tbody>
+                @foreach (var l in Model)
+                {
+                    var overdue = l.Status == "Borrowed" && l.DueDate.Date < DateTime.Today;
+                    <tr class="@(overdue ? "table-danger" : "")">
+                        <td>@l.Book?.Title</td>
+                        <td>@l.IssueDate.ToString("dd/MM/yyyy")</td>
+                        <td>@l.DueDate.ToString("dd/MM/yyyy")</td>
+                        <td>@(l.ReturnDate.HasValue ? l.ReturnDate.Value.ToString("dd/MM/yyyy") : "—")</td>
+                        <td><span class="badge @(l.Status == "Returned" ? "bg-success" : overdue ? "bg-danger" : "bg-primary")">@(overdue && l.Status == "Borrowed" ? "Overdue" : l.Status)</span></td>
+                        <td>@(l.Fine != null ? $"{l.Fine.Amount:F2} BDT {(l.Fine.IsPaid ? "(Paid)" : "(Unpaid)")}" : "—")</td>
+                    </tr>
+                }
+                </tbody>
+            </table>
+        </div>
+    </div>
+}

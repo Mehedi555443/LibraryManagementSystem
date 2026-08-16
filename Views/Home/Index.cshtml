@@ -1,0 +1,43 @@
+@model UserDashboardViewModel
+@{
+    ViewData["Title"] = "Home";
+    var activeLoans = Model.Loans.Where(l => l.Status == "Borrowed").OrderBy(l => l.DueDate).ToList();
+    var activeReservations = Model.Reservations.Count(r => r.Status == "Pending" || r.Status == "Ready");
+    var unpaidFines = Model.Fines.Where(f => !f.IsPaid).ToList();
+    var overdueLoans = activeLoans.Count(l => l.DueDate.Date < DateTime.Today);
+}
+
+<section class="member-hero mb-4">
+    <div class="member-hero__glow"></div>
+    <div class="member-hero__content">
+        <div class="member-hero__eyebrow"><i class="bi bi-stars"></i> Your digital reading space</div>
+        <h1>Welcome back, <span>@User.Identity?.Name</span></h1>
+        <p>Everything you need for your next great read, in one calm and beautifully organized place.</p>
+        <div class="d-flex flex-wrap gap-2"><a asp-controller="Book" asp-action="Browse" class="btn btn-light member-hero__primary"><i class="bi bi-search me-2"></i>Explore catalogue</a><a asp-controller="User" asp-action="Dashboard" class="btn btn-outline-light member-hero__secondary">My dashboard <i class="bi bi-arrow-up-right ms-1"></i></a></div>
+    </div>
+    <div class="member-hero__art" aria-hidden="true"><div class="member-orbit member-orbit--one"></div><div class="member-orbit member-orbit--two"></div><div class="member-book member-book--one"></div><div class="member-book member-book--two"></div><div class="member-book member-book--three"></div><div class="member-hero__spark"><i class="bi bi-book-half"></i></div></div>
+</section>
+
+<section class="row g-3 mb-4" aria-label="Library summary">
+    <div class="col-sm-6 col-xl-3"><div class="member-stat"><div class="member-stat__icon text-primary bg-primary-subtle"><i class="bi bi-journal-check"></i></div><div><div class="member-stat__value">@activeLoans.Count</div><div class="member-stat__label">Books on loan</div></div><a asp-controller="Loan" asp-action="MyLoans" aria-label="View my loans"><i class="bi bi-arrow-right"></i></a></div></div>
+    <div class="col-sm-6 col-xl-3"><div class="member-stat"><div class="member-stat__icon text-warning bg-warning-subtle"><i class="bi bi-bookmark-star"></i></div><div><div class="member-stat__value">@activeReservations</div><div class="member-stat__label">Active holds</div></div><a asp-controller="Reservation" asp-action="MyReservations" aria-label="View my reservations"><i class="bi bi-arrow-right"></i></a></div></div>
+    <div class="col-sm-6 col-xl-3"><div class="member-stat"><div class="member-stat__icon text-danger bg-danger-subtle"><i class="bi bi-exclamation-circle"></i></div><div><div class="member-stat__value">@overdueLoans</div><div class="member-stat__label">Overdue books</div></div><a asp-controller="Loan" asp-action="MyLoans" aria-label="Review overdue books"><i class="bi bi-arrow-right"></i></a></div></div>
+    <div class="col-sm-6 col-xl-3"><div class="member-stat"><div class="member-stat__icon text-success bg-success-subtle"><i class="bi bi-cash-stack"></i></div><div><div class="member-stat__value">@unpaidFines.Count</div><div class="member-stat__label">Outstanding fines</div></div><a asp-controller="User" asp-action="Dashboard" aria-label="View my fines"><i class="bi bi-arrow-right"></i></a></div></div>
+</section>
+
+<section class="mb-4"><div class="section-heading"><div><div class="section-kicker">Quick access</div><h2>Continue your library journey</h2></div></div><div class="row g-3 mt-0">
+    <div class="col-md-4"><a asp-controller="Book" asp-action="Browse" class="member-action member-action--blue"><span class="member-action__icon"><i class="bi bi-search"></i></span><span><strong>Browse books</strong><small>Discover your next favourite title.</small></span><i class="bi bi-arrow-up-right member-action__arrow"></i></a></div>
+    <div class="col-md-4"><a asp-controller="Loan" asp-action="MyLoans" class="member-action member-action--violet"><span class="member-action__icon"><i class="bi bi-arrow-left-right"></i></span><span><strong>My loans</strong><small>Check due dates and reading history.</small></span><i class="bi bi-arrow-up-right member-action__arrow"></i></a></div>
+    <div class="col-md-4"><a asp-controller="Reservation" asp-action="MyReservations" class="member-action member-action--amber"><span class="member-action__icon"><i class="bi bi-bookmark-check"></i></span><span><strong>My reservations</strong><small>Follow your holds from request to pickup.</small></span><i class="bi bi-arrow-up-right member-action__arrow"></i></a></div>
+</div></section>
+
+<section class="row g-4">
+    <div class="col-lg-7"><div class="member-panel h-100"><div class="member-panel__header"><div><div class="section-kicker">Reading now</div><h2>Loan overview</h2></div><a asp-controller="Loan" asp-action="MyLoans" class="link-primary fw-semibold small">View all <i class="bi bi-arrow-right"></i></a></div>
+        @if (activeLoans.Any()) { <div class="member-loan-list">@foreach (var loan in activeLoans.Take(3)) { var overdue = loan.DueDate.Date < DateTime.Today; <div class="member-loan"><div class="member-loan__cover"><i class="bi bi-book"></i></div><div class="flex-grow-1 min-w-0"><div class="fw-bold text-truncate">@loan.Book?.Title</div><div class="small text-muted">Due @loan.DueDate.ToString("dd MMM yyyy")</div></div><span class="badge @(overdue ? "text-bg-danger" : "text-bg-success")">@(overdue ? "Overdue" : "On time")</span></div> }</div> }
+        else { <div class="member-empty"><i class="bi bi-journal-plus"></i><div><strong>Nothing checked out right now</strong><p>Find a book that sparks your curiosity.</p></div><a asp-controller="Book" asp-action="Browse" class="btn btn-sm btn-outline-primary">Browse books</a></div> }
+    </div></div>
+    <div class="col-lg-5"><div class="member-panel h-100"><div class="member-panel__header"><div><div class="section-kicker">Picked for you</div><h2>Recommendations</h2></div><a asp-controller="Recommendation" asp-action="Index" class="link-primary fw-semibold small">See more <i class="bi bi-arrow-right"></i></a></div>
+        @if (Model.RecommendedBooks.Any()) { <div class="member-recommendations">@foreach (var book in Model.RecommendedBooks.Take(2)) { <a asp-controller="Book" asp-action="Details" asp-route-id="@book.BookId" class="member-recommendation"><div class="member-recommendation__cover"><i class="bi bi-book-half"></i></div><div class="min-w-0"><strong class="d-block text-truncate">@book.Title</strong><small class="text-muted d-block text-truncate">@book.Author?.AuthorName</small><span>View book <i class="bi bi-arrow-right"></i></span></div></a> }</div> }
+        else { <div class="member-empty member-empty--compact"><i class="bi bi-stars"></i><div><strong>Your recommendations will appear here</strong><p>Borrow books to personalize this list.</p></div></div> }
+    </div></div>
+</section>

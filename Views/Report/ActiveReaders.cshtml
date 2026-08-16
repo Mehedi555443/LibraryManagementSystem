@@ -1,0 +1,7 @@
+@model IEnumerable<LibraryManagementSystem.Data.Repositories.UserActivityViewDto>
+@{ ViewData["Title"] = "Active Readers"; }
+<div class="d-flex justify-content-between align-items-end mb-4"><div><h5 class="fw-bold mb-1">Member activity</h5><p class="text-muted small mb-0">Readers ordered by borrowing and reservation activity.</p></div><a asp-action="Index" class="btn btn-outline-secondary btn-sm">Back to reports</a></div>
+<div class="card"><div class="card-body p-0 table-responsive"><table class="table table-hover mb-0"><thead><tr><th>Reader</th><th>Loans</th><th>Active</th><th>Reservations</th><th>Unpaid fines</th><th>Last activity</th><th>Status</th></tr></thead><tbody>
+@foreach (var reader in Model) { <tr><td><div class="fw-semibold">@reader.Name</div><small class="text-muted">@reader.UniversityId</small></td><td>@reader.TotalLoans</td><td>@reader.ActiveLoans</td><td>@reader.TotalReservations</td><td>@reader.UnpaidFines.ToString("F2") BDT</td><td>@(reader.LastLoanDate?.ToString("dd MMM yyyy") ?? "No loans")</td><td><span class="badge @(reader.ActivityStatus == "Active Borrower" ? "bg-success" : "bg-secondary")">@reader.ActivityStatus</span></td></tr> }
+@if (!Model.Any()) { <tr><td colspan="7"><div class="empty-state"><div class="empty-icon"><i class="bi bi-people"></i></div>No active reader records found.</div></td></tr> }
+</tbody></table></div></div>

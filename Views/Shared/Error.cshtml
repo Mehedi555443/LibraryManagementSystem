@@ -1,0 +1,11 @@
+@model ErrorViewModel
+@{ ViewData["Title"] = "Error"; }
+<div class="container py-5 text-center">
+    <i class="bi bi-exclamation-triangle-fill text-danger" style="font-size:4rem;"></i>
+    <h1 class="mt-3">Something went wrong</h1>
+    @if (Model.ShowRequestId)
+    {
+        <p class="text-muted">Request ID: <code>@Model.RequestId</code></p>
+    }
+    <a asp-controller="Home" asp-action="Index" class="btn btn-primary mt-3">Go Home</a>
+</div>

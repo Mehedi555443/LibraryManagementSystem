@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Controllers",
+    "\\Controllers\\DatabaseScripts",
+    "\\Views",
+    "\\Views\\Recommendation",
+    "\\Views\\Report",
+    "\\Views\\Reservation",
+    "\\Views\\Settings",
+    "\\Views\\Shared",
+    "\\Views\\User"
+  ],
+  "SelectedNode": "\\Controllers\\AccountController.cs",
+  "PreviewInSolutionExplorer": false
+}

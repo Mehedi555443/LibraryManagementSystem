@@ -1,0 +1,23 @@
+@model ReportViewModel
+@{ ViewData["Title"] = "Reports"; }
+<h4 class="fw-bold mb-4"><i class="bi bi-bar-chart me-2"></i>Reports Overview</h4>
+<div class="row g-3 mb-4">
+    <div class="col-md-3"><div class="card text-center p-3 bg-primary text-white"><div class="fs-2 fw-bold">@Model.TotalBooks</div><div class="small">Total Books</div></div></div>
+    <div class="col-md-3"><div class="card text-center p-3 bg-success text-white"><div class="fs-2 fw-bold">@Model.TotalLoans</div><div class="small">Total Loans Issued</div></div></div>
+    <div class="col-md-3"><div class="card text-center p-3 bg-info text-white"><div class="fs-2 fw-bold">@Model.TotalReservations</div><div class="small">Reservations</div></div></div>
+    <div class="col-md-3"><div class="card text-center p-3 bg-danger text-white"><div class="fs-2 fw-bold">@Model.TotalFines</div><div class="small">Fines Issued</div></div></div>
+</div>
+<div class="row g-3 mb-4">
+    <div class="col-md-4"><div class="card p-3 text-center"><div class="fs-4 fw-bold text-warning">@Model.BorrowedBooks</div><div class="small text-muted">Currently on Loan</div></div></div>
+    <div class="col-md-4"><div class="card p-3 text-center"><div class="fs-4 fw-bold text-secondary">@Model.PendingReservations</div><div class="small text-muted">Pending Reservations</div></div></div>
+    <div class="col-md-4"><div class="card p-3 text-center"><div class="fs-4 fw-bold text-danger">@Model.TotalFineAmount.ToString("F2") BDT</div><div class="small text-muted">Unpaid Fine Amount</div></div></div>
+</div>
+<h5 class="fw-semibold mb-3">Detailed Reports</h5>
+<div class="row g-3">
+    <div class="col-md-4"><a asp-action="LoanReport" class="card text-decoration-none text-dark p-3 d-flex flex-row align-items-center gap-3"><i class="bi bi-arrow-left-right fs-3 text-primary"></i><div><div class="fw-semibold">Loan Issue Report</div><div class="small text-muted">All issued loans + top borrowed</div></div></a></div>
+    <div class="col-md-4"><a asp-action="FineReport" class="card text-decoration-none text-dark p-3 d-flex flex-row align-items-center gap-3"><i class="bi bi-currency-exchange fs-3 text-danger"></i><div><div class="fw-semibold">Fine Report</div><div class="small text-muted">Fines summary</div></div></a></div>
+    <div class="col-md-4"><a asp-action="ReservationReport" class="card text-decoration-none text-dark p-3 d-flex flex-row align-items-center gap-3"><i class="bi bi-bookmark-check fs-3 text-warning"></i><div><div class="fw-semibold">Reservation Report</div><div class="small text-muted">Reservation summary</div></div></a></div>
+    <div class="col-md-4"><a asp-action="MostBorrowedBooks" class="card text-decoration-none text-dark p-3 d-flex flex-row align-items-center gap-3"><i class="bi bi-bar-chart-line fs-3 text-primary"></i><div><div class="fw-semibold">Most Borrowed Books</div><div class="small text-muted">Collection popularity rankings</div></div></a></div>
+    <div class="col-md-4"><a asp-action="ActiveReaders" class="card text-decoration-none text-dark p-3 d-flex flex-row align-items-center gap-3"><i class="bi bi-people fs-3 text-success"></i><div><div class="fw-semibold">Active Readers</div><div class="small text-muted">Member borrowing activity</div></div></a></div>
+    <div class="col-md-4"><a asp-action="DepartmentStatistics" class="card text-decoration-none text-dark p-3 d-flex flex-row align-items-center gap-3"><i class="bi bi-buildings fs-3 text-info"></i><div><div class="fw-semibold">Department Statistics</div><div class="small text-muted">Member and circulation by department</div></div></a></div>
+</div>

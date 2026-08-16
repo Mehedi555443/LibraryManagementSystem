@@ -1,0 +1,480 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\admin\\downloads\\librarymanagementsystem1-main (5)\\librarymanagementsystem1-main\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\admin\\downloads\\librarymanagementsystem1-main (5)\\librarymanagementsystem1-main\\services\\interfaces\\ireservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:services\\interfaces\\ireservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\admin\\downloads\\librarymanagementsystem1-main (5)\\librarymanagementsystem1-main\\services\\interfaces\\iloanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:services\\interfaces\\iloanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\admin\\downloads\\librarymanagementsystem1-main (5)\\librarymanagementsystem1-main\\services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\admin\\downloads\\librarymanagementsystem1-main (5)\\librarymanagementsystem1-main\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\admin\\downloads\\librarymanagementsystem1-main (5)\\librarymanagementsystem1-main\\services\\bulkuserimportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:services\\bulkuserimportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\admin\\downloads\\librarymanagementsystem1-main (5)\\librarymanagementsystem1-main\\services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\admin\\downloads\\librarymanagementsystem1-main (5)\\librarymanagementsystem1-main\\services\\authorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:services\\authorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\admin\\downloads\\librarymanagementsystem1-main (5)\\librarymanagementsystem1-main\\librarymanagementsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\admin\\downloads\\librarymanagementsystem1-main (5)\\librarymanagementsystem1-main\\controllers\\databasescripts\\006_createindexes.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:controllers\\databasescripts\\006_createindexes.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\admin\\downloads\\librarymanagementsystem1-main (5)\\librarymanagementsystem1-main\\controllers\\databasescripts\\005_migrationscript.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:controllers\\databasescripts\\005_migrationscript.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\admin\\downloads\\librarymanagementsystem1-main (5)\\librarymanagementsystem1-main\\controllers\\databasescripts\\004_createviews.sql004_createviews.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:controllers\\databasescripts\\004_createviews.sql004_createviews.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\admin\\downloads\\librarymanagementsystem1-main (5)\\librarymanagementsystem1-main\\controllers\\databasescripts\\002_createfunctions.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:controllers\\databasescripts\\002_createfunctions.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\admin\\downloads\\librarymanagementsystem1-main (5)\\librarymanagementsystem1-main\\controllers\\databasescripts\\001_createstoredprocedures.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:controllers\\databasescripts\\001_createstoredprocedures.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\admin\\downloads\\librarymanagementsystem1-main (5)\\librarymanagementsystem1-main\\controllers\\databasescripts\\000_createsequences.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:controllers\\databasescripts\\000_createsequences.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\admin\\downloads\\librarymanagementsystem1-main (5)\\librarymanagementsystem1-main\\models\\dtos\\reportdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:models\\dtos\\reportdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\admin\\downloads\\librarymanagementsystem1-main (5)\\librarymanagementsystem1-main\\models\\dtos\\loandtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:models\\dtos\\loandtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\admin\\downloads\\librarymanagementsystem1-main (5)\\librarymanagementsystem1-main\\models\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:models\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\admin\\downloads\\librarymanagementsystem1-main (5)\\librarymanagementsystem1-main\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\admin\\downloads\\librarymanagementsystem1-main (5)\\librarymanagementsystem1-main\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\admin\\downloads\\librarymanagementsystem1-main (5)\\librarymanagementsystem1-main\\models\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:models\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\admin\\downloads\\librarymanagementsystem1-main (5)\\librarymanagementsystem1-main\\models\\librarysettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:models\\librarysettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\admin\\downloads\\librarymanagementsystem1-main (5)\\librarymanagementsystem1-main\\models\\fine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:models\\fine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\admin\\downloads\\librarymanagementsystem1-main (5)\\librarymanagementsystem1-main\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\admin\\downloads\\librarymanagementsystem1-main (5)\\librarymanagementsystem1-main\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\admin\\downloads\\librarymanagementsystem1-main (5)\\librarymanagementsystem1-main\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\admin\\downloads\\librarymanagementsystem1-main (5)\\librarymanagementsystem1-main\\controllers\\authorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:controllers\\authorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\admin\\downloads\\librarymanagementsystem1-main (5)\\librarymanagementsystem1-main\\data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\admin\\downloads\\librarymanagementsystem1-main (5)\\librarymanagementsystem1-main\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 21,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReportService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Services\\ReportService.cs",
+              "RelativeDocumentMoniker": "Services\\ReportService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Services\\ReportService.cs",
+              "RelativeToolTip": "Services\\ReportService.cs",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T09:49:58.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BulkUserImportService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Services\\BulkUserImportService.cs",
+              "RelativeDocumentMoniker": "Services\\BulkUserImportService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Services\\BulkUserImportService.cs",
+              "RelativeToolTip": "Services\\BulkUserImportService.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAA9wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T09:48:00.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BookService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Services\\BookService.cs",
+              "RelativeDocumentMoniker": "Services\\BookService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Services\\BookService.cs",
+              "RelativeToolTip": "Services\\BookService.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T09:47:21.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthorService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Services\\AuthorService.cs",
+              "RelativeDocumentMoniker": "Services\\AuthorService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Services\\AuthorService.cs",
+              "RelativeToolTip": "Services\\AuthorService.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAA4wCcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T09:44:54.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LibraryManagementSystem.csproj",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\LibraryManagementSystem.csproj",
+              "RelativeDocumentMoniker": "LibraryManagementSystem.csproj",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\LibraryManagementSystem.csproj",
+              "RelativeToolTip": "LibraryManagementSystem.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-13T09:44:19.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "006_CreateIndexes.sql",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Controllers\\DatabaseScripts\\006_CreateIndexes.sql",
+              "RelativeDocumentMoniker": "Controllers\\DatabaseScripts\\006_CreateIndexes.sql",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Controllers\\DatabaseScripts\\006_CreateIndexes.sql",
+              "RelativeToolTip": "Controllers\\DatabaseScripts\\006_CreateIndexes.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-08-13T09:44:16.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "005_MigrationScript.sql",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Controllers\\DatabaseScripts\\005_MigrationScript.sql",
+              "RelativeDocumentMoniker": "Controllers\\DatabaseScripts\\005_MigrationScript.sql",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Controllers\\DatabaseScripts\\005_MigrationScript.sql",
+              "RelativeToolTip": "Controllers\\DatabaseScripts\\005_MigrationScript.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-08-13T09:44:15.768Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "004_CreateViews.sql004_CreateViews.sql",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Controllers\\DatabaseScripts\\004_CreateViews.sql004_CreateViews.sql",
+              "RelativeDocumentMoniker": "Controllers\\DatabaseScripts\\004_CreateViews.sql004_CreateViews.sql",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Controllers\\DatabaseScripts\\004_CreateViews.sql004_CreateViews.sql",
+              "RelativeToolTip": "Controllers\\DatabaseScripts\\004_CreateViews.sql004_CreateViews.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-08-13T09:44:14.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "002_CreateFunctions.sql",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Controllers\\DatabaseScripts\\002_CreateFunctions.sql",
+              "RelativeDocumentMoniker": "Controllers\\DatabaseScripts\\002_CreateFunctions.sql",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Controllers\\DatabaseScripts\\002_CreateFunctions.sql",
+              "RelativeToolTip": "Controllers\\DatabaseScripts\\002_CreateFunctions.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-08-13T09:43:57.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "001_CreateStoredProcedures.sql",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Controllers\\DatabaseScripts\\001_CreateStoredProcedures.sql",
+              "RelativeDocumentMoniker": "Controllers\\DatabaseScripts\\001_CreateStoredProcedures.sql",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Controllers\\DatabaseScripts\\001_CreateStoredProcedures.sql",
+              "RelativeToolTip": "Controllers\\DatabaseScripts\\001_CreateStoredProcedures.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-08-13T09:43:44.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "000_CreateSequences.sql",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Controllers\\DatabaseScripts\\000_CreateSequences.sql",
+              "RelativeDocumentMoniker": "Controllers\\DatabaseScripts\\000_CreateSequences.sql",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Controllers\\DatabaseScripts\\000_CreateSequences.sql",
+              "RelativeToolTip": "Controllers\\DatabaseScripts\\000_CreateSequences.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-08-13T09:43:36.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ReportDTOs.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Models\\DTOs\\ReportDTOs.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs\\ReportDTOs.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Models\\DTOs\\ReportDTOs.cs",
+              "RelativeToolTip": "Models\\DTOs\\ReportDTOs.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAA8wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T09:42:16.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LoanDTOs.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Models\\DTOs\\LoanDTOs.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs\\LoanDTOs.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Models\\DTOs\\LoanDTOs.cs",
+              "RelativeToolTip": "Models\\DTOs\\LoanDTOs.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T09:42:15.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBcAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T09:42:04.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "Models\\Role.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Models\\Role.cs",
+              "RelativeToolTip": "Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T09:42:03.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Reservation.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Models\\Reservation.cs",
+              "RelativeDocumentMoniker": "Models\\Reservation.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Models\\Reservation.cs",
+              "RelativeToolTip": "Models\\Reservation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T09:42:00.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Loan.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Models\\Loan.cs",
+              "RelativeDocumentMoniker": "Models\\Loan.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Models\\Loan.cs",
+              "RelativeToolTip": "Models\\Loan.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA9wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T09:41:58.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LibrarySettings.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Models\\LibrarySettings.cs",
+              "RelativeDocumentMoniker": "Models\\LibrarySettings.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Models\\LibrarySettings.cs",
+              "RelativeToolTip": "Models\\LibrarySettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T09:41:57.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Fine.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Models\\Fine.cs",
+              "RelativeDocumentMoniker": "Models\\Fine.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Models\\Fine.cs",
+              "RelativeToolTip": "Models\\Fine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T09:41:56.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "Models\\Book.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Models\\Book.cs",
+              "RelativeToolTip": "Models\\Book.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T09:41:40.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Author.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Models\\Author.cs",
+              "RelativeDocumentMoniker": "Models\\Author.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Models\\Author.cs",
+              "RelativeToolTip": "Models\\Author.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T09:41:36.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T09:40:26.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "Services\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Services\\CategoryService.cs",
+              "RelativeToolTip": "Services\\CategoryService.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAIwCYAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-09T03:39:23.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AuthorController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Controllers\\AuthorController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthorController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Controllers\\AuthorController.cs",
+              "RelativeToolTip": "Controllers\\AuthorController.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-09T03:39:00.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IReservationService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Services\\Interfaces\\IReservationService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IReservationService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Services\\Interfaces\\IReservationService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IReservationService.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-09T03:38:50.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ILoanService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Services\\Interfaces\\ILoanService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\ILoanService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Services\\Interfaces\\ILoanService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\ILoanService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-09T03:38:44.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Data\\SeedData.cs",
+              "RelativeDocumentMoniker": "Data\\SeedData.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Data\\SeedData.cs",
+              "RelativeToolTip": "Data\\SeedData.cs",
+              "ViewState": "AgIAANYAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-09T03:38:28.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-09T03:38:24.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\LibraryManagementSystem1-main (5)\\LibraryManagementSystem1-main\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-09T03:35:33.409Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

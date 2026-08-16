@@ -1,0 +1,30 @@
+@model IEnumerable<LibraryManagementSystem.Models.Fine>
+@{ ViewData["Title"] = "Fine Collection"; }
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h4 class="fw-bold mb-0"><i class="bi bi-cash-coin me-2"></i>Fine Collection</h4>
+</div>
+<form method="get" class="d-flex gap-2 mb-3">
+    <input type="text" name="uniId" value="@ViewBag.UniId" class="form-control form-control-sm" placeholder="Search by University ID..." style="width:220px" />
+    <select name="status" class="form-select form-select-sm" style="width:140px">
+        <option value="Unpaid" selected="@(ViewBag.Status == "Unpaid")">Unpaid</option>
+        <option value="Paid" selected="@(ViewBag.Status == "Paid")">Paid</option>
+        <option value="All" selected="@(ViewBag.Status == "All")">All fines</option>
+    </select>
+    <button type="submit" class="btn btn-outline-primary btn-sm">Filter</button>
+    <a asp-action="Index" class="btn btn-outline-secondary btn-sm">Clear</a>
+</form>
+<div class="card"><div class="card-body p-0"><table class="table table-hover mb-0">
+    <thead class="table-light"><tr><th>#</th><th>Student</th><th>Book</th><th>Amount</th><th>Generated</th><th>Paid</th><th>Status</th><th>Action</th></tr></thead>
+    <tbody>
+    @foreach (var fine in Model)
+    {
+        <tr>
+            <td>@fine.FineId</td><td>@fine.Loan?.User?.Name <small class="text-muted">(@fine.Loan?.User?.UniversityId)</small></td><td>@fine.Loan?.Book?.Title</td>
+            <td class="fw-semibold">@fine.Amount.ToString("F2") BDT</td><td>@fine.FineDate.ToString("dd/MM/yyyy")</td><td>@(fine.PaidDate?.ToString("dd/MM/yyyy HH:mm") ?? "—")</td>
+            <td><span class="badge @(fine.IsPaid ? "bg-success" : "bg-danger")">@(fine.IsPaid ? "Paid" : "Unpaid")</span></td>
+            <td>@if (!fine.IsPaid) { <form asp-action="Collect" asp-route-id="@fine.FineId" method="post" class="d-inline">@Html.AntiForgeryToken()<input type="hidden" name="returnUniId" value="@ViewBag.UniId" /><input type="hidden" name="returnStatus" value="@ViewBag.Status" /><button type="submit" class="btn btn-success btn-sm py-0">Collect Payment</button></form> }</td>
+        </tr>
+    }
+    @if (!Model.Any()) { <tr><td colspan="8" class="text-center text-muted py-3">No fine records found.</td></tr> }
+    </tbody>
+</table></div></div>

@@ -1,0 +1,53 @@
+@model IEnumerable<LibraryManagementSystem.Models.Reservation>
+@{ ViewData["Title"] = "My Reservations"; }
+<div class="mb-4"><h5 class="fw-bold mb-1">Your reading queue</h5><p class="small text-muted mb-0">Keep an eye on book holds and collection deadlines.</p></div>
+@if (!Model.Any())
+{
+    <div class="empty-state">
+        <div class="empty-icon"><i class="bi bi-bookmark-x"></i></div>
+        <div class="fw-semibold text-dark">Your queue is clear</div>
+        <p class="mt-2">You have no active reservations.</p>
+        <a asp-controller="Book" asp-action="Browse" class="btn btn-primary btn-sm">Browse Books</a>
+    </div>
+}
+else
+{
+    <div class="card">
+        <div class="card-body p-0 table-responsive">
+            <table class="table table-hover mb-0">
+                <thead class="table-light">
+                    <tr><th>Book</th><th>Reserved On</th><th>Status</th><th>Ready Until</th><th>Actions</th></tr>
+                </thead>
+                <tbody>
+                @foreach (var r in Model)
+                {
+                    <tr>
+                        <td class="fw-semibold">@r.Book?.Title</td>
+                        <td>@r.ReservationDate.ToString("dd/MM/yyyy")</td>
+                        <td>
+                            <span class="badge @(r.Status switch { "Ready" => "bg-success", "Pending" => "bg-warning text-dark", "Claimed" => "bg-info", _ => "bg-secondary" })">
+                                @r.Status
+                            </span>
+                            @if (r.Status == "Ready")
+                            {
+                                <small class="text-success d-block">Visit library to collect!</small>
+                            }
+                        </td>
+                        <td>@(r.ExpiryDate.HasValue ? r.ExpiryDate.Value.ToString("dd/MM/yyyy HH:mm") : "—")</td>
+                        <td>
+                            @if (r.Status == "Pending" || r.Status == "Ready")
+                            {
+                                <form asp-action="UserCancel" asp-route-id="@r.ReservationId" method="post" class="d-inline"
+                                      onsubmit="return confirm('Cancel this reservation?')">
+                                    @Html.AntiForgeryToken()
+                                    <button type="submit" class="btn btn-outline-danger btn-sm py-0">Cancel</button>
+                                </form>
+                            }
+                        </td>
+                    </tr>
+                }
+                </tbody>
+            </table>
+        </div>
+    </div>
+}
